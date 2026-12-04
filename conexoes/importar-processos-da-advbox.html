@@ -1,0 +1,305 @@
+<!doctype html>
+<html lang="pt-BR" data-raiz="../">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Importar processos da Advbox | Ajuda do JuridFlow</title>
+<meta name="description" content="Traga os processos e os clientes da Advbox para o JuridFlow por uma planilha XLSX, com prévia antes de gravar e a opção de já ligar o monitoramento.">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<link rel="canonical" href="https://ajuda.juridflow.com.br/conexoes/importar-processos-da-advbox.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Central de Ajuda do JuridFlow">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:title" content="Importar processos da Advbox">
+<meta property="og:description" content="Traga os processos e os clientes da Advbox para o JuridFlow por uma planilha XLSX, com prévia antes de gravar e a opção de já ligar o monitoramento.">
+<meta property="og:url" content="https://ajuda.juridflow.com.br/conexoes/importar-processos-da-advbox.html">
+<meta property="og:image" content="https://ajuda.juridflow.com.br/imagens/conexoes/advbox/01-aba-monitoramento-importar.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#6d28d9">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"TechArticle","headline":"Importar processos da Advbox","description":"Traga os processos e os clientes da Advbox para o JuridFlow por uma planilha XLSX, com prévia antes de gravar e a opção de já ligar o monitoramento.","inLanguage":"pt-BR","dateModified":"2026-12-04","image":["https://ajuda.juridflow.com.br/imagens/conexoes/advbox/01-aba-monitoramento-importar.png"],"author":{"@type":"Organization","name":"Equipe JuridFlow","url":"https://juridflow.com.br"},"publisher":{"@type":"Organization","name":"JuridFlow","url":"https://juridflow.com.br"},"mainEntityOfPage":"https://ajuda.juridflow.com.br/conexoes/importar-processos-da-advbox.html","isPartOf":{"@type":"WebSite","name":"Central de Ajuda do JuridFlow","url":"https://ajuda.juridflow.com.br/"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Todas as coleções","item":"https://ajuda.juridflow.com.br/"},{"@type":"ListItem","position":2,"name":"Conexões","item":"https://ajuda.juridflow.com.br/conexoes/"},{"@type":"ListItem","position":3,"name":"Importar processos da Advbox"}]}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Poppins:wght@600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../estilo.css">
+</head>
+<body>
+
+<div class="barra">
+  <div class="barra-dentro">
+    <a class="marca" href="../index.html" aria-label="Central de Ajuda do JuridFlow">
+      <svg viewBox="0 0 512 512" aria-hidden="true"><defs><linearGradient id="gm" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#7c3aed"/><stop offset="1" stop-color="#4f46e5"/></linearGradient></defs><rect width="512" height="512" rx="118" fill="url(#gm)"/><path d="M 291.8 133.1 L 291.8 307.2 A 71.7 71.7 0 0 1 148.5 307.2" fill="none" stroke="#fff" stroke-width="69.1" stroke-linecap="round" stroke-linejoin="round"/><circle cx="366.1" cy="327.7" r="36.9" fill="#c4b5fd"/></svg>
+      <span class="marca-nome">Jurid<b>Flow</b></span>
+      <span class="marca-ajuda">Central de Ajuda</span>
+    </a>
+    <a class="barra-link" href="https://juridflow.com.br">Ir para o JuridFlow</a>
+  </div>
+</div>
+
+<div class="busca-faixa compacta" id="topo">
+  <div class="busca-dentro">
+    
+    <form class="busca" role="search" onsubmit="return false">
+      <svg class="busca-icone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+      <label for="q" class="visualmente-oculto" style="position:absolute;left:-9999px">Buscar na ajuda</label>
+      <input id="q" type="search" placeholder="Buscar na ajuda" autocomplete="off" aria-controls="resultados" aria-autocomplete="list">
+      <ul class="resultados" id="resultados" role="listbox" hidden></ul>
+    </form>
+  </div>
+</div>
+
+<main class="pagina">
+  <div class="grade">
+    <aside class="indice" aria-label="Nesta página">
+      <p class="indice-titulo">Nesta página</p>
+      <ol data-indice></ol>
+    </aside>
+
+    <article class="artigo">
+      <header class="artigo-topo">
+        <nav class="trilha" aria-label="Trilha">
+          <a href="../index.html">Todas as coleções</a><span class="sep" aria-hidden="true">›</span>
+          <a href="index.html">Conexões</a><span class="sep ultimo" aria-hidden="true">›</span>
+          <span class="ultimo" aria-current="page">Importar processos da Advbox</span>
+        </nav>
+        <h1>Importar processos da Advbox</h1>
+        <p class="linha-fina">Se o escritório usava a Advbox, você não precisa digitar tudo de novo. Exporte uma planilha na Advbox e envie para o JuridFlow. Ele cria os <strong>clientes</strong> e os <strong>processos</strong> de uma vez. Antes de gravar, mostra uma <strong>prévia</strong> do que vai acontecer.</p>
+        <div class="autor">
+          <svg viewBox="0 0 512 512" aria-hidden="true"><defs><linearGradient id="ga" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#7c3aed"/><stop offset="1" stop-color="#4f46e5"/></linearGradient></defs><rect width="512" height="512" rx="118" fill="url(#ga)"/><path d="M 291.8 133.1 L 291.8 307.2 A 71.7 71.7 0 0 1 148.5 307.2" fill="none" stroke="#fff" stroke-width="69.1" stroke-linecap="round" stroke-linejoin="round"/><circle cx="366.1" cy="327.7" r="36.9" fill="#c4b5fd"/></svg>
+          <div><b>Equipe JuridFlow</b>Atualizado em 4 de dezembro de 2026</div>
+        </div>
+      </header>
+
+      <details class="indice-celular">
+        <summary>Nesta página</summary>
+        <ol data-indice></ol>
+      </details>
+
+<p style="margin-top:22px">Este artigo é da importação <strong>por planilha</strong>. Existe outro caminho, em <strong>Configurações › Controladoria</strong>, que usa o token da Advbox. Ele não é este.</p>
+
+<h2 id="antes-de-comecar">Antes de começar</h2>
+<ul>
+<li><strong>Quem pode importar:</strong> quem pode <strong>criar</strong> e <strong>editar</strong> clientes. Sem elas, o sistema responde «Sem permissão para importar processos.» (falta criar) ou «Sem permissão para vincular processos.» (falta editar). Veja <a href="../primeiros-passos/cargos-e-permissoes.html">Cargos e permissões</a>.</li>
+<li><strong>O arquivo:</strong> uma planilha <strong>.xlsx</strong>, exportada da Advbox. A janela do JuridFlow explica: «Exporte de Advbox → Processos → Exportar XLSX. O arquivo deve ter as 28 colunas padrão da Advbox.» A janela diz <strong>Máximo 10MB</strong>.</li>
+<li><strong>O que o JuridFlow lê:</strong> só a primeira aba da planilha. Das colunas, ele usa o <strong>Nome do cliente</strong>, o <strong>Tipo de ação</strong>, o <strong>Número do processo</strong> e o <strong>Valor da causa</strong>.</li>
+<li><strong>O que não é importado:</strong> nada além disso. Fase, etapa, responsável e as outras colunas ficam de fora.</li>
+<li><strong>Monitoramento:</strong> se for ligar o monitoramento, cada processo monitorado ocupa uma <strong>vaga do plano</strong>. Veja o que o seu plano tem em <strong>Configurações › Meu plano</strong> (<a href="../primeiros-passos/meu-plano.html">Meu plano</a>). O dono vê também, no topo da aba <strong>Vigiados</strong>, quantas vagas de processo estão em uso.</li>
+</ul>
+
+<h2 id="passo-a-passo">Passo a passo</h2>
+<ol class="passos">
+<li class="passo" id="passo-1">
+<span class="passo-num" aria-hidden="true">1</span>
+<div class="passo-corpo">
+<div class="passo-texto">
+<p><strong>Exporte a planilha na Advbox.</strong> Siga o caminho que a janela do JuridFlow mostra: <strong>Advbox → Processos → Exportar XLSX</strong>.</p>
+</div>
+</div>
+</li>
+<li class="passo" id="passo-2">
+<span class="passo-num" aria-hidden="true">2</span>
+<div class="passo-corpo">
+<div class="passo-texto">
+<p><strong>No JuridFlow, clique em Processos</strong> e depois na aba <strong>Vigiados</strong>.</p>
+</div>
+</div>
+</li>
+<li class="passo" id="passo-3">
+<span class="passo-num" aria-hidden="true">3</span>
+<div class="passo-corpo">
+<div class="passo-texto">
+<p><strong>Clique no botão ⋯</strong>, no topo da aba, logo depois do botão <strong>Vigiar</strong>. Ele abre as outras ações da lista.</p>
+</div>
+</div>
+</li>
+<li class="passo com-foto" id="passo-4">
+<span class="passo-num" aria-hidden="true">4</span>
+<div class="passo-corpo">
+<div class="passo-texto">
+<p><strong>Clique em Importar da Advbox.</strong></p>
+</div>
+<figure>
+<button class="foto" type="button" aria-label="Ampliar a imagem do passo 4">
+<img src="../imagens/conexoes/advbox/01-aba-monitoramento-importar.webp" width="1536" height="1000" alt="Processos, aba Vigiados: a aba (2), o botão ⋯ (3) e Importar da Advbox (4)" decoding="async">
+</button>
+<figcaption>Os números vermelhos são os passos. Clique na imagem para ampliar.</figcaption>
+</figure>
+</div>
+</li>
+<li class="passo com-foto" id="passo-5">
+<span class="passo-num" aria-hidden="true">5</span>
+<div class="passo-corpo">
+<div class="passo-texto">
+<p><strong>Clique na área «Clique pra escolher o arquivo .xlsx»</strong> e escolha a planilha. A janela lê o arquivo. Só aceita arquivos que terminam em <strong>.xlsx</strong>.</p>
+</div>
+<figure>
+<button class="foto foto-janela" type="button" aria-label="Ampliar a imagem do passo 5">
+<img src="../imagens/conexoes/advbox/02-janela-escolher-arquivo.webp" width="788" height="342" alt="Janela Importar processos da Advbox, com a área de escolher o arquivo (5)" loading="lazy" decoding="async">
+</button>
+</figure>
+</div>
+</li>
+<li class="passo com-foto" id="passo-6">
+<span class="passo-num" aria-hidden="true">6</span>
+<div class="passo-corpo">
+<div class="passo-texto">
+<p><strong>Confira a prévia.</strong> Nada foi gravado ainda. A janela mostra o nome do arquivo, quantas linhas tem a planilha, cinco contadores e uma tabela com cada linha. Veja <a href="#o-que-cada-contador-quer-dizer">O que cada contador quer dizer</a>.</p>
+</div>
+<figure>
+<button class="foto foto-janela" type="button" aria-label="Ampliar a imagem do passo 6">
+<img src="../imagens/conexoes/advbox/03-previa-da-planilha.webp" width="788" height="724" alt="Prévia da planilha, com os contadores (6) e a tabela de linhas" loading="lazy" decoding="async">
+</button>
+</figure>
+</div>
+</li>
+<li class="passo" id="passo-7">
+<span class="passo-num" aria-hidden="true">7</span>
+<div class="passo-corpo">
+<div class="passo-texto">
+<p><strong>Se quiser, ligue o monitoramento.</strong> Esse bloco só aparece quando há linhas que podem ser monitoradas. Ligue <strong>Ativar monitoramento automático</strong> e escolha a credencial na lista. Veja <a href="#monitorar-os-processos-na-importacao">Monitorar os processos na importação</a>.</p>
+</div>
+</div>
+</li>
+<li class="passo com-foto" id="passo-8">
+<span class="passo-num" aria-hidden="true">8</span>
+<div class="passo-corpo">
+<div class="passo-texto">
+<p><strong>Clique no botão de importar.</strong> O nome dele muda com a prévia: <strong>Importar 3 processo(s)</strong> ou, com o monitoramento ligado, <strong>Importar 3 + ativar 4 monitor(es)</strong>.</p>
+</div>
+<figure>
+<button class="foto foto-janela" type="button" aria-label="Ampliar a imagem do passo 8">
+<img src="../imagens/conexoes/advbox/04-ativar-monitoramento.webp" width="788" height="900" alt="Prévia com o monitoramento ligado: o interruptor (7) e o botão de importar (8)" loading="lazy" decoding="async">
+</button>
+</figure>
+<div class="passo-depois">
+<p>A janela mostra «Importando lote … de …». <strong>Não feche a janela</strong> enquanto isso. Ela só fecha quando termina.</p>
+</div>
+</div>
+</li>
+</ol>
+
+<h2 id="como-saber-se-deu-certo">Como saber se deu certo</h2>
+<p>A janela mostra <strong>Importação finalizada</strong>, com os números:</p>
+<ul>
+<li><strong>Processos criados</strong></li>
+<li><strong>Já existiam (pulados)</strong></li>
+<li><strong>Clientes criados</strong></li>
+<li><strong>Clientes reutilizados</strong></li>
+</ul>
+<figure>
+<button class="foto foto-janela" type="button" aria-label="Ampliar a imagem">
+<img src="../imagens/conexoes/advbox/05-importacao-finalizada.webp" width="788" height="379" alt="Importação finalizada, com os números de processos e de clientes" loading="lazy" decoding="async">
+</button>
+</figure>
+<p>Se algumas linhas falharam, aparece uma caixa «N linha(s) com erro», com <strong>Linha N: motivo</strong> para cada uma. As outras linhas foram importadas normalmente.</p>
+<p>Clique em <strong>Fechar</strong>. Cada processo aparece na ficha do cliente, em <strong>Clientes</strong>, aba <strong>Processos</strong>. Os que ficaram com o monitoramento ligado aparecem também em <strong>Processos › Vigiados</strong>.</p>
+
+<h2 id="o-que-cada-contador-quer-dizer">O que cada contador quer dizer</h2>
+<table class="tabela">
+<thead><tr><th scope="col">Contador (e selo da linha)</th><th scope="col">O que quer dizer</th><th scope="col">O que acontece</th></tr></thead>
+<tbody>
+<tr><td><strong>Novos</strong></td><td>Cliente e número do processo corretos, e esse processo ainda não está ligado a esse cliente.</td><td>É importado.</td></tr>
+<tr><td><strong>Já existem</strong></td><td>O mesmo cliente já tem esse processo cadastrado.</td><td>Não é importado de novo. Só entra se você ligar o monitoramento, para ligar o monitor dele.</td></tr>
+<tr><td><strong>Outro cliente</strong></td><td>O número já está cadastrado para outro cliente do escritório. A janela diz que é para evitar duplicata sem querer.</td><td>Fica de fora.</td></tr>
+<tr><td><strong>Sem cliente</strong></td><td>A linha não tem nome de cliente.</td><td>Fica de fora.</td></tr>
+<tr><td><strong>CNJ inválido</strong></td><td>O número do processo falta, está fora do formato CNJ ou o dígito verificador não confere.</td><td>Fica de fora.</td></tr>
+</tbody>
+</table>
+<p>Passe o mouse sobre <strong>Outro cliente</strong> para ver com qual cliente o número já está.</p>
+
+<details class="secao-recolhida">
+<summary><h2 id="deu-algo-errado">Deu algo errado?</h2></summary>
+<div class="secao-corpo">
+<table class="tabela">
+<thead><tr><th scope="col">O que aparece</th><th scope="col">O que fazer</th></tr></thead>
+<tbody>
+<tr><td>«Arquivo precisa ser .xlsx»</td><td>Exporte de novo em XLSX.</td></tr>
+<tr><td>«Falha ao ler planilha»</td><td>Leia o motivo logo abaixo. Se ele disser «Cabeçalho não bate com export Advbox», o arquivo não é o export da Advbox. A planilha precisa ter as colunas <strong>Nome do cliente</strong> e <strong>Número do processo</strong>.</td></tr>
+<tr><td>«Nada pra importar.»</td><td>A prévia não tem nenhuma linha <strong>Nova</strong> (nem <strong>Já existe</strong> com o monitoramento ligado).</td></tr>
+<tr><td>«Limite do plano (N processos vigiados): monitor não criado, sem cobrança.»</td><td>O plano não tem mais vaga de monitoramento. O processo foi importado, mas sem monitor.</td></tr>
+<tr><td>«Monitor não criado: …»</td><td>O processo foi importado, mas o monitor não. O motivo vem escrito.</td></tr>
+<tr><td>Mensagem do tribunal «ainda não foi comprovado»</td><td>O processo de um tribunal do Trabalho foi importado, mas o monitor não foi criado. Esses tribunais ainda estão em teste.</td></tr>
+<tr><td>«… do TJSP entram só no cadastro, sem vigiar. Para vigiar processo do TJSP, cadastre no Cofre a senha do eproc de São Paulo.»</td><td>O Cofre não tem a credencial do eproc de São Paulo. Cadastre-a no Cofre e importe a mesma planilha de novo: o que já existe é pulado, e o monitor é ligado.</td></tr>
+<tr><td>«… a credencial do eproc de São Paulo não está ativa no Cofre. Valide no Cofre e importe de novo.»</td><td>A credencial está em <strong>Erro</strong>, <strong>Expirada</strong> ou <strong>Validando</strong>. No Cofre, clique em <strong>Validar agora</strong>. Com ela <strong>Ativa</strong>, importe a mesma planilha de novo.</td></tr>
+<tr><td>«… do TJSP no 2º grau entram só no cadastro, sem vigiar.»</td><td>O JuridFlow lê só o 1º grau do eproc por enquanto. O processo fica cadastrado, sem monitor.</td></tr>
+</tbody>
+</table>
+</div>
+</details>
+<h2 id="monitorar-os-processos-na-importacao">Monitorar os processos na importação</h2>
+<p>Com <strong>Ativar monitoramento automático</strong> ligado, a janela mostra o que será monitorado:</p>
+<ul>
+<li><strong>Tribunais de consulta pública</strong> (a janela cita o TRF-5): são monitorados <strong>sem credencial</strong>. A janela mostra quantos são.</li>
+<li><strong>Tribunais com credencial:</strong> escolha na lista a credencial do <strong>Cofre</strong>. A lista mostra, para cada credencial, quantos processos da planilha ela atende (<strong>elegível(is)</strong>). Só são monitorados os processos do mesmo sistema da credencial escolhida. Os outros ficam só como processo cadastrado, sem monitor.</li>
+<li><strong>TJSP:</strong> com a credencial do eproc de São Paulo <strong>Ativa</strong> no Cofre, os processos do TJSP do <strong>1º grau</strong> são monitorados por ela, sem escolher nada na lista. A janela avisa, em verde: «2 processos do TJSP vão ser vigiados pelo eproc de São Paulo, com a credencial do Cofre.». Os do <strong>2º grau</strong> ficam só cadastrados, porque o JuridFlow lê só o 1º grau do eproc por enquanto. Sem a credencial ativa, todos os do TJSP ficam só cadastrados. Nos dois casos, a janela diz o motivo, em amarelo (veja <a href="#deu-algo-errado">Deu algo errado?</a>).</li>
+<li>A lista de credenciais mostra só as do <strong>PJe</strong>. A do eproc não aparece nela: serve só para o TJSP, e entra sozinha.</li>
+<li>Se não há credencial do PJe ativa, a janela avisa <span class="deu-certo">«Nenhuma credencial do PJe ativa»</span> e leva ao Cofre. Veja <a href="guardar-o-login-do-tribunal-no-cofre.html">Guardar o login do tribunal no Cofre</a>.</li>
+</ul>
+<p>Cada processo monitorado ocupa uma <strong>vaga do plano</strong>. A janela mostra o total no quadro <strong>Total: N processo(s) vão monitorar</strong>. Se a vaga acaba no meio, os que passaram do limite ficam como processo cadastrado, sem monitor (<strong>Fora do limite do plano</strong>).</p>
+<p>No resumo do fim aparece o quadro <strong>Monitoramento</strong>, com <strong>Ativados</strong>, <strong>Já ativos</strong> (o processo já estava monitorado), <strong>Não elegíveis</strong> e, quando houver, <strong>Fora do limite do plano</strong>.</p>
+
+<details class="secao-recolhida">
+<summary><h2 id="como-o-sistema-faz-por-tras">Como o sistema faz por trás</h2></summary>
+<div class="secao-corpo">
+<ul>
+<li><strong>O arquivo vai para o servidor.</strong> A janela envia a planilha, o servidor lê e cruza com o que o escritório já tem. Só depois do seu clique em importar é que algo é gravado.</li>
+<li><strong>Cada linha vira um cliente e um processo.</strong> O cliente é procurado pelo CPF ou CNPJ e, se a linha não traz documento, pelo nome (sem diferença de maiúsculas e acentos). Se já existe, é <strong>reutilizado</strong>. Se não, é <strong>criado</strong>.</li>
+<li><strong>No nome do cliente.</strong> A Advbox põe o CPF ou CNPJ entre parênteses depois do nome. Se a célula tem mais de um cliente, separados por «;», todos são criados, mas o processo fica ligado só ao <strong>primeiro</strong>.</li>
+<li><strong>Cliente novo:</strong> entra com a etiqueta <code>advbox-import</code>, com quem importou como responsável. Sem CPF ou CNPJ, entra com a marca <strong>documentação pendente</strong>.</li>
+<li><strong>Processo novo:</strong> entra com o número CNJ, o tribunal (descoberto pelo número), a classe (coluna <strong>Tipo de ação</strong>) e o valor da causa. O polo é <strong>ativo</strong> e o tipo é <strong>litigioso</strong>.</li>
+<li><strong>Em lotes de 50 linhas.</strong> A janela envia as linhas aos poucos e mostra o andamento. Uma linha com erro não impede as outras.</li>
+<li><strong>Pode importar a mesma planilha de novo.</strong> O que já existe é pulado. Isso serve para ligar o monitoramento depois, sem duplicar nada.</li>
+</ul>
+</div>
+</details>
+<h2 id="perguntas">Perguntas</h2>
+<details class="pergunta" id="o-juridflow-muda-alguma-coisa-na-advbox">
+<summary><h3>O JuridFlow muda alguma coisa na Advbox?</h3></summary>
+<div class="resposta">
+<p>Não. Ele só lê a planilha que você enviou.</p>
+</div>
+</details>
+<details class="pergunta" id="a-planilha-tem-o-mesmo-processo-duas-vezes-o-que-acontece">
+<summary><h3>A planilha tem o mesmo processo duas vezes. O que acontece?</h3></summary>
+<div class="resposta">
+<p>A segunda ocorrência já encontra o processo criado pela primeira e é contada em <strong>Já existiam (pulados)</strong>.</p>
+</div>
+</details>
+<details class="pergunta" id="posso-ligar-o-monitoramento-depois">
+<summary><h3>Posso ligar o monitoramento depois?</h3></summary>
+<div class="resposta">
+<p>Sim. Importe a mesma planilha de novo e ligue <strong>Ativar monitoramento automático</strong>. As linhas <strong>Já existem</strong> passam a contar, só para ligar o monitor. Para um processo só, use <strong>Processos › Vigiados › Vigiar › Um processo</strong>.</p>
+</div>
+</details>
+<details class="pergunta" id="importei-com-erro-numa-linha-e-agora">
+<summary><h3>Importei com erro numa linha. E agora?</h3></summary>
+<div class="resposta">
+<p>Veja o motivo da linha na caixa de erros. As demais foram importadas. Corrija a planilha e importe de novo: o que já está no JuridFlow é pulado.</p>
+</div>
+</details>
+
+
+      <nav class="vizinhos" aria-label="Outros artigos">
+        <a class="vizinho anterior" href="verificacao-dupla-djen-e-tribunal.html"><span>← Anterior</span><b>Verificação dupla: DJEN e tribunal</b></a>
+        
+      </nav>
+    </article>
+  </div>
+
+  <section class="ajuda-final" id="ajuda-final" aria-label="Ainda com dúvida">
+    <p><b>Ainda com dúvida?</b><br>Fale com a gente pelo e-mail <a href="mailto:contato@juridflow.com.br">contato@juridflow.com.br</a>.</p>
+  </section>
+</main>
+
+<footer class="rodape">JuridFlow, um produto Devular.</footer>
+
+<dialog class="zoom" id="zoom" aria-label="Imagem ampliada">
+  <button class="zoom-fechar" type="button" data-fechar>Fechar ✕</button>
+  <img alt="">
+</dialog>
+
+<script src="../busca.js"></script>
+<script src="../ajuda.js"></script>
+</body>
+</html>
