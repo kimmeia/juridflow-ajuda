@@ -1,0 +1,268 @@
+<!doctype html>
+<html lang="pt-BR" data-raiz="../">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>JurisIA: perguntas sobre um caso | Ajuda do JuridFlow</title>
+<meta name="description" content="A JurisIA responde perguntas sobre um caso ou sobre como o tribunal costuma decidir, mostra de onde tirou cada coisa e ajuda a rascunhar a peça. Está em beta.">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<link rel="canonical" href="https://ajuda.juridflow.com.br/ferramentas/jurisia.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Central de Ajuda do JuridFlow">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:title" content="JurisIA: perguntas sobre um caso">
+<meta property="og:description" content="A JurisIA responde perguntas sobre um caso ou sobre como o tribunal costuma decidir, mostra de onde tirou cada coisa e ajuda a rascunhar a peça. Está em beta.">
+<meta property="og:url" content="https://ajuda.juridflow.com.br/ferramentas/jurisia.html">
+<meta property="og:image" content="https://ajuda.juridflow.com.br/imagens/ferramentas/jurisia/01-tela-inicial.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#6d28d9">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"TechArticle","headline":"JurisIA: perguntas sobre um caso","description":"A JurisIA responde perguntas sobre um caso ou sobre como o tribunal costuma decidir, mostra de onde tirou cada coisa e ajuda a rascunhar a peça. Está em beta.","inLanguage":"pt-BR","dateModified":"2026-12-06","image":["https://ajuda.juridflow.com.br/imagens/ferramentas/jurisia/01-tela-inicial.png"],"author":{"@type":"Organization","name":"Equipe JuridFlow","url":"https://juridflow.com.br"},"publisher":{"@type":"Organization","name":"JuridFlow","url":"https://juridflow.com.br"},"mainEntityOfPage":"https://ajuda.juridflow.com.br/ferramentas/jurisia.html","isPartOf":{"@type":"WebSite","name":"Central de Ajuda do JuridFlow","url":"https://ajuda.juridflow.com.br/"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Todas as coleções","item":"https://ajuda.juridflow.com.br/"},{"@type":"ListItem","position":2,"name":"Ferramentas","item":"https://ajuda.juridflow.com.br/ferramentas/"},{"@type":"ListItem","position":3,"name":"JurisIA: perguntas sobre um caso"}]}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Poppins:wght@600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../estilo.css">
+</head>
+<body>
+
+<div class="barra">
+  <div class="barra-dentro">
+    <a class="marca" href="../index.html" aria-label="Central de Ajuda do JuridFlow">
+      <svg viewBox="0 0 512 512" aria-hidden="true"><defs><linearGradient id="gm" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#7c3aed"/><stop offset="1" stop-color="#4f46e5"/></linearGradient></defs><rect width="512" height="512" rx="118" fill="url(#gm)"/><path d="M 291.8 133.1 L 291.8 307.2 A 71.7 71.7 0 0 1 148.5 307.2" fill="none" stroke="#fff" stroke-width="69.1" stroke-linecap="round" stroke-linejoin="round"/><circle cx="366.1" cy="327.7" r="36.9" fill="#c4b5fd"/></svg>
+      <span class="marca-nome">Jurid<b>Flow</b></span>
+      <span class="marca-ajuda">Central de Ajuda</span>
+    </a>
+    <a class="barra-link" href="https://juridflow.com.br">Ir para o JuridFlow</a>
+  </div>
+</div>
+
+<div class="busca-faixa compacta" id="topo">
+  <div class="busca-dentro">
+    
+    <form class="busca" role="search" onsubmit="return false">
+      <svg class="busca-icone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+      <label for="q" class="visualmente-oculto" style="position:absolute;left:-9999px">Buscar na ajuda</label>
+      <input id="q" type="search" placeholder="Buscar na ajuda" autocomplete="off" aria-controls="resultados" aria-autocomplete="list">
+      <ul class="resultados" id="resultados" role="listbox" hidden></ul>
+    </form>
+  </div>
+</div>
+
+<main class="pagina">
+  <div class="grade">
+    <aside class="indice" aria-label="Nesta página">
+      <p class="indice-titulo">Nesta página</p>
+      <ol data-indice></ol>
+    </aside>
+
+    <article class="artigo">
+      <header class="artigo-topo">
+        <nav class="trilha" aria-label="Trilha">
+          <a href="../index.html">Todas as coleções</a><span class="sep" aria-hidden="true">›</span>
+          <a href="index.html">Ferramentas</a><span class="sep ultimo" aria-hidden="true">›</span>
+          <span class="ultimo" aria-current="page">JurisIA: perguntas sobre um caso</span>
+        </nav>
+        <h1>JurisIA: perguntas sobre um caso</h1>
+        <p class="linha-fina">A JurisIA é um assistente de IA para o trabalho jurídico. Você escreve uma pergunta, como numa conversa, e ela responde. Ela pode <strong>ler o caso de um cliente</strong> (processo e documentos), <strong>medir como o tribunal costuma decidir</strong> casos parecidos e <strong>citar súmulas e ementas</strong>, com link para o site do tribunal. Se você pedir, ela também escreve uma minuta.</p>
+        <div class="autor">
+          <svg viewBox="0 0 512 512" aria-hidden="true"><defs><linearGradient id="ga" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#7c3aed"/><stop offset="1" stop-color="#4f46e5"/></linearGradient></defs><rect width="512" height="512" rx="118" fill="url(#ga)"/><path d="M 291.8 133.1 L 291.8 307.2 A 71.7 71.7 0 0 1 148.5 307.2" fill="none" stroke="#fff" stroke-width="69.1" stroke-linecap="round" stroke-linejoin="round"/><circle cx="366.1" cy="327.7" r="36.9" fill="#c4b5fd"/></svg>
+          <div><b>Equipe JuridFlow</b>Atualizado em 6 de dezembro de 2026</div>
+        </div>
+      </header>
+
+      <details class="indice-celular">
+        <summary>Nesta página</summary>
+        <ol data-indice></ol>
+      </details>
+
+<p style="margin-top:22px">Ela está em <strong>beta</strong>: a própria tela mostra esse selo ao lado do nome. Quem confere a resposta, as citações e qualquer minuta é o advogado. A tela repete isso: «Minuta gerada por IA — revisão e assinatura do advogado obrigatórias antes de protocolar.»</p>
+
+<h2 id="antes-de-comecar">Antes de começar</h2>
+<ul>
+<li><strong>A JurisIA precisa estar liberada no seu escritório</strong>, pelo plano ou contratada à parte. Se não estiver, a tela diz «JurisIA é contratado à parte». Se o contrato venceu, diz «O contrato do JurisIA venceu», e as conversas continuam salvas. Se foi suspensa, diz «JurisIA suspenso». Nos três casos, <a href="#ajuda-final">fale com a gente</a> pelo <code>contato@juridflow.com.br</code>.</li>
+<li><strong>Quem pode usar:</strong> quem pode ver <strong>Processos</strong>. A tela e as perguntas pedem essa permissão. Se o item <strong>JurisIA</strong> não aparece no grupo <strong>Ferramentas</strong> do menu, o seu cargo não tem essa permissão. Veja <a href="../primeiros-passos/cargos-e-permissoes.html">Cargos e permissões</a>.</li>
+<li><strong>Quem muda as fontes e as instruções da IA</strong> (botão <strong>Configurar</strong>): só quem pode editar Processos.</li>
+<li><strong>Há um limite de mensagens por mês.</strong> O alto da tela mostra quantas o escritório já usou no mês. Só conta a pergunta que recebe resposta: se a IA não responde, a mensagem volta para o mês. Quando o limite acaba, o campo da pergunta fica desligado. O limite depende do que o escritório contratou.</li>
+<li><strong>As conversas são do escritório inteiro.</strong> Quem tem acesso vê as conversas de todos e pode renomear e excluir qualquer uma. Não escreva ali o que não deve ser visto pela equipe.</li>
+</ul>
+
+<h2 id="o-que-a-jurisia-usa-para-responder">O que a JurisIA usa para responder</h2>
+<p>Ela decide sozinha o que consultar, conforme a pergunta. Você não escolhe um modo. Ela pode usar:</p>
+<ul>
+<li><strong>Os autos e os documentos do caso</strong> que você escolheu (veja o passo 2).</li>
+<li><strong>Súmulas e ementas</strong> carregadas no sistema. É isso que ela cita, com link para o site oficial.</li>
+<li><strong>O acervo de processos dos tribunais</strong>, para dizer como os casos costumam terminar. A conta é feita no banco de dados, sobre todos os casos do recorte, e o resultado aparece num quadro próprio.</li>
+<li><strong>As fontes do escritório</strong> (botão <strong>Configurar</strong>) e o histórico de como pedidos parecidos terminaram no próprio escritório. Nada disso sai do escritório.</li>
+</ul>
+<p><strong>Quais tribunais ela cobre?</strong> Depende do que está carregado hoje. Para ver, abra o painel <strong>O que a IA está usando</strong> (na seção Escolher o caso, mais abaixo). Ele mostra quantas súmulas e ementas existem, de quantos tribunais, e de que tribunal vem a medida do acervo. Se o tribunal que você quer não aparece ali, não conte com a medida dele. Sem súmula e sem ementa, a resposta mede, mas não cita.</p>
+
+<h2 id="passo-a-passo">Passo a passo</h2>
+<h3 id="fazer-uma-pergunta">Fazer uma pergunta</h3>
+<ol class="passos">
+<li class="passo" id="passo-1">
+<span class="passo-num" aria-hidden="true">1</span>
+<div class="passo-corpo">
+<div class="passo-texto">
+<p><strong>Clique em JurisIA, no grupo Ferramentas do menu.</strong> Abre a conversa, com «Como posso ajudar?» no meio e a lista de conversas do escritório à esquerda.</p>
+</div>
+</div>
+</li>
+<li class="passo" id="passo-2">
+<span class="passo-num" aria-hidden="true">2</span>
+<div class="passo-corpo">
+<div class="passo-texto">
+<p><strong>Se a pergunta é sobre um cliente, clique em Escolher caso.</strong> Escolher um caso é opcional. Sem caso, ela responde do mesmo jeito, só não terá os autos. Veja a seção Escolher o caso, mais abaixo.</p>
+</div>
+</div>
+</li>
+<li class="passo com-foto" id="passo-3">
+<span class="passo-num" aria-hidden="true">3</span>
+<div class="passo-corpo">
+<div class="passo-texto">
+<p><strong>Escreva a pergunta no campo e aperte Enter, ou clique no botão de enviar.</strong> Use Shift + Enter para pular linha. A pergunta precisa ter pelo menos 3 caracteres. Se preferir, clique numa das sugestões do meio da tela: sem caso escolhido, elas vêm do que há no acervo; com caso, são pedidos sobre ele. Enquanto ela trabalha, a tela diz «Lendo o caso e medindo o acervo…».</p>
+</div>
+<figure>
+<button class="foto" type="button" aria-label="Ampliar a imagem do passo 3">
+<img src="../imagens/ferramentas/jurisia/01-tela-inicial.webp" width="1536" height="900" alt="A tela inicial: o botão Escolher caso (2), o campo da pergunta (3) e, no meio, as sugestões" decoding="async">
+</button>
+<figcaption>Os números vermelhos são os passos. Clique na imagem para ampliar.</figcaption>
+</figure>
+<div class="passo-depois">
+<h3 id="ler-a-resposta">Ler a resposta</h3>
+<figure>
+<button class="foto" type="button" aria-label="Ampliar a imagem do passo 3">
+<img src="../imagens/ferramentas/jurisia/02-resposta.webp" width="1536" height="1300" alt="Uma resposta: os selos e o texto (4), o que sustenta a resposta (5), como o tribunal vem decidindo (6) e o botão de exportar (7)" loading="lazy" decoding="async">
+</button>
+</figure>
+</div>
+</div>
+</li>
+<li class="passo" id="passo-4">
+<span class="passo-num" aria-hidden="true">4</span>
+<div class="passo-corpo">
+<div class="passo-texto">
+<p><strong>Leia o texto e os selos acima dele.</strong> Os selos dizem o que ela consultou: quantos documentos leu, quantas movimentações dos autos usou, quantos textos oficiais citou e quantos casos mediu no acervo. No texto, as letrinhas dizem de onde veio cada trecho: <strong>D</strong> é documento do caso, <strong>F</strong> é fonte do escritório e <strong>A</strong> é acervo público. Uma legenda logo abaixo conta quantas de cada.</p>
+<p>Se algo não se confirmou na checagem, aparece um <strong>aviso amarelo</strong>, com um triângulo, acima do texto. Por exemplo: ela citou uma súmula ou um julgado que não achou nas fontes, ou um que a base tem como cancelado, revogado ou superado. Leia o aviso e confira antes de usar. Se algum documento não pôde ser lido, ele aparece em «Documentos que ela não conseguiu ler».</p>
+</div>
+</div>
+</li>
+<li class="passo" id="passo-5">
+<span class="passo-num" aria-hidden="true">5</span>
+<div class="passo-corpo">
+<div class="passo-texto">
+<p><strong>Veja «O que sustenta a resposta».</strong> Lista as súmulas e as ementas que o texto cita, com o tribunal, o trecho e o link <strong>ver no tribunal</strong>. Abra o link e confira no site do tribunal antes de usar na peça.</p>
+</div>
+</div>
+</li>
+<li class="passo" id="passo-6">
+<span class="passo-num" aria-hidden="true">6</span>
+<div class="passo-corpo">
+<div class="passo-texto">
+<p><strong>Veja «Como este tribunal vem decidindo».</strong> É a estatística: quantos processos foram decididos e que parte terminou em cada resultado, como procedente, parcialmente procedente, improcedente ou acordo. <strong>Isso mede como os casos costumam terminar; não fundamenta a peça.</strong> Se a amostra é pequena, o quadro avisa que é indício, não tese firmada.</p>
+</div>
+</div>
+</li>
+<li class="passo com-foto" id="passo-7">
+<span class="passo-num" aria-hidden="true">7</span>
+<div class="passo-corpo">
+<div class="passo-texto">
+<p><strong>Para levar o texto, clique em Exportar como DOCX.</strong> O sistema baixa um arquivo do Word com a resposta, para você editar.</p>
+<p><strong>Para continuar a conversa</strong>, escreva na mesma conversa (por exemplo, «deixa mais enxuto»). Para começar outro assunto, clique em <strong>Novo trabalho</strong>.</p>
+<h3 id="escolher-o-caso-e-ver-o-que-a-ia-esta-usando">Escolher o caso e ver o que a IA está usando</h3>
+<p>Clique em <strong>Escolher caso</strong>. Abre a folha <strong>Caso e fontes</strong>.</p>
+</div>
+<figure>
+<button class="foto foto-janela" type="button" aria-label="Ampliar a imagem do passo 7">
+<img src="../imagens/ferramentas/jurisia/03-caso-e-fontes.webp" width="397" height="900" alt="A folha Caso e fontes: a busca do cliente e o painel O que a IA está usando" loading="lazy" decoding="async">
+</button>
+</figure>
+<div class="passo-depois">
+<ul class="artigo-lista">
+<li><strong>Caso em análise.</strong> Digite pelo menos 2 letras do nome do cliente em <strong>Buscar cliente…</strong> e clique nele. Se ele tiver mais de um processo, escolha o certo em <strong>Trocar processo</strong>. A escolha fica gravada na conversa: ao reabrir a conversa mais tarde, o mesmo caso volta. Para tirar o caso, use o botão de remover ao lado do nome.</li>
+<li><strong>O que a IA está usando.</strong> Mostra quantas súmulas e ementas existem e de quantos tribunais, de que tribunal vem a medida do acervo e o que vem do seu escritório. Embaixo vem o aviso: «O acervo é público e igual para todos os escritórios. Nada dos seus processos entra nele.»</li>
+</ul>
+<h3 id="renomear-ou-excluir-uma-conversa">Renomear ou excluir uma conversa</h3>
+<p>Na lista de conversas, clique nos três pontinhos ao lado do título. <strong>Renomear</strong> troca o título, que nasce da primeira pergunta. <strong>Excluir</strong> apaga a conversa, depois de uma confirmação. Lembre que a lista é do escritório inteiro.</p>
+<h3 id="configurar-a-ia-instrucoes-e-fontes-proprias">Configurar a IA (instruções e fontes próprias)</h3>
+<p>O botão <strong>Configurar</strong> abre «Configurar o Agente Jurídico». Lá você escreve as <strong>instruções do agente</strong> (tom, cláusulas padrão, preferências de redação) e cadastra <strong>fontes próprias</strong>: súmula, lei ou artigo, precedente, tese ou modelo, colando o texto, pondo um link ou anexando um arquivo. Ela usa isso nas respostas e nas minutas. Só quem pode editar Processos salva.</p>
+</div>
+</div>
+</li>
+</ol>
+
+<h2 id="perguntar-de-dentro-de-um-processo">Perguntar de dentro de um processo</h2>
+<p>Em <strong>Processos</strong>, na aba <strong>Vigiados</strong>, clique no processo para abrir a ficha. A aba <strong>Robô e IA</strong> da ficha tem uma JurisIA só sobre aquele processo. Ali o campo diz «Pergunte sobre este processo…», com sugestões como «Tem prazo correndo pra mim?». A resposta vem <strong>só das movimentações daquele processo</strong>, com a movimentação que a sustenta. Quando não acha, diz «Não encontrei nos autos». Embaixo: «Beta — confira as fontes antes de peticionar.» Ali também só conta no mês a pergunta que recebe resposta. Veja <a href="../carteira/processos-novidades-e-vigiados.html">Processos: Novidades e Vigiados</a>.</p>
+
+<h2 id="como-saber-se-deu-certo">Como saber se deu certo</h2>
+<ul>
+<li>A resposta aparece na conversa, com os selos do que ela consultou.</li>
+<li>A conversa entra na lista <strong>Conversas</strong>, com o título tirado da primeira pergunta.</li>
+<li>O contador de mensagens do mês, no alto da tela, sobe um.</li>
+</ul>
+
+<details class="secao-recolhida">
+<summary><h2 id="deu-algo-errado">Deu algo errado?</h2></summary>
+<div class="secao-corpo">
+<table class="tabela">
+<thead><tr><th scope="col">O que aparece</th><th scope="col">O que fazer</th></tr></thead>
+<tbody>
+<tr><td>Um aviso amarelo acima da resposta</td><td>Algo não se confirmou nas fontes. Confira o que o aviso aponta antes de usar.</td></tr>
+<tr><td>«Este turno não produziu resposta» ou «Resposta descartada pela checagem»</td><td>Nada foi afirmado sem fonte. Pergunte de outro jeito.</td></tr>
+<tr><td>«A IA não respondeu» ou «JurisIA indisponível»</td><td>Tente de novo daqui a pouco. A pergunta sem resposta não conta no mês. Se continuar, <a href="#ajuda-final">fale com a gente</a> pelo <code>contato@juridflow.com.br</code>.</td></tr>
+<tr><td>O campo da pergunta desligado</td><td>As mensagens do mês acabaram. O limite recomeça no mês seguinte.</td></tr>
+<tr><td>«JurisIA é contratado à parte», «O contrato do JurisIA venceu» ou «JurisIA suspenso»</td><td>A JurisIA não está liberada no seu escritório. <a href="#ajuda-final">Fale com a gente</a> pelo <code>contato@juridflow.com.br</code>.</td></tr>
+</tbody>
+</table>
+</div>
+</details>
+<h2 id="perguntas">Perguntas</h2>
+<details class="pergunta" id="a-jurisia-protocola-ou-envia-a-peca">
+<summary><h3>A JurisIA protocola ou envia a peça?</h3></summary>
+<div class="resposta">
+<p>Não. Ela só escreve a minuta. Quem revisa, assina e protocola é o advogado.</p>
+</div>
+</details>
+<details class="pergunta" id="posso-copiar-a-sumula-da-resposta-direto-na-peticao">
+<summary><h3>Posso copiar a súmula da resposta direto na petição?</h3></summary>
+<div class="resposta">
+<p>Confira antes no link <strong>ver no tribunal</strong>. A IA pode errar, e por isso a tela mostra o link e os avisos.</p>
+</div>
+</details>
+<details class="pergunta" id="ela-cobre-o-tribunal-da-minha-acao">
+<summary><h3>Ela cobre o tribunal da minha ação?</h3></summary>
+<div class="resposta">
+<p>Veja o painel <strong>O que a IA está usando</strong>. Só o que está lá é medido ou citado.</p>
+</div>
+</details>
+<details class="pergunta" id="a-pergunta-que-deu-erro-conta-no-mes">
+<summary><h3>A pergunta que deu erro conta no mês?</h3></summary>
+<div class="resposta">
+<p>Não. Só conta a pergunta que recebe resposta.</p>
+</div>
+</details>
+
+
+      <nav class="vizinhos" aria-label="Outros artigos">
+        <a class="vizinho anterior" href="../carteira/kanban.html"><span>← Anterior</span><b>Kanban: funis, colunas e cards</b></a>
+        <a class="vizinho proximo" href="calculos.html"><span>Próximo artigo →</span><b>Cálculos</b></a>
+      </nav>
+    </article>
+  </div>
+
+  <section class="ajuda-final" id="ajuda-final" aria-label="Ainda com dúvida">
+    <p><b>Ainda com dúvida?</b><br>Fale com a gente pelo e-mail <a href="mailto:contato@juridflow.com.br">contato@juridflow.com.br</a>.</p>
+  </section>
+</main>
+
+<footer class="rodape">JuridFlow, um produto Devular.</footer>
+
+<dialog class="zoom" id="zoom" aria-label="Imagem ampliada">
+  <button class="zoom-fechar" type="button" data-fechar>Fechar ✕</button>
+  <img alt="">
+</dialog>
+
+<script src="../busca.js"></script>
+<script src="../ajuda.js"></script>
+</body>
+</html>
