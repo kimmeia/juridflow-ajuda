@@ -198,7 +198,10 @@ figcaption { font-size: 13px; color: var(--apoio); margin-top: 8px; }
 .nota-lilas { background: var(--lilas); color: #2e1d5c; }
 .nota-vermelha { background: var(--vermelho-bg); color: #6d1230; border: 1px solid rgba(200,30,75,.18); }
 .nota-vermelha strong { color: var(--vermelho); }
-.deu-certo { background: var(--verde-bg); color: #0a3d26; border-radius: 8px; padding: 1px 8px; font-weight: 700; white-space: nowrap; }
+.deu-certo {
+  background: var(--verde-bg); color: #0a3d26; border-radius: 8px; padding: 1px 8px; font-weight: 700; white-space: nowrap;
+  -webkit-box-decoration-break: clone; box-decoration-break: clone;
+}
 
 /* Tabelas */
 .tabela { width: 100%; border-collapse: separate; border-spacing: 0; margin: 8px 0 22px; font-size: 15px; border: 1px solid var(--borda); border-radius: 14px; overflow: hidden; }
@@ -291,6 +294,14 @@ figcaption { font-size: 13px; color: var(--apoio); margin-top: 8px; }
 }
 .ajuda-final p { margin: 0; }
 .ajuda-final b { font-family: "Poppins", sans-serif; font-weight: 600; font-size: 17px; }
+/* Botão do WhatsApp no fim da página (04/12/2026). O verde escuro da casa (--verde) dá contraste de 5,7:1 com a letra
+   branca; o verde do WhatsApp (#25D366) com letra branca não passa de 2:1. */
+.botao-whatsapp {
+  display: inline-block; background: var(--verde); color: #fff; font-weight: 700; font-size: 15px; line-height: 1.2;
+  text-decoration: none; border-radius: 999px; padding: 12px 20px; white-space: nowrap; transition: background .15s;
+}
+.botao-whatsapp:hover { background: #055c37; color: #fff; }
+.ajuda-final .sem-quebra { white-space: nowrap; } /* o número do WhatsApp não se parte no celular */
 .preencher { background: #fff7d6; color: #6b4e00; border-radius: 6px; padding: 2px 8px; font-weight: 700; font-size: 14px; }
 .rodape { text-align: center; font-size: 13px; color: var(--apoio); padding: 0 16px 36px; }
 
@@ -322,6 +333,10 @@ figcaption { font-size: 13px; color: var(--apoio); margin-top: 8px; }
   .passo { grid-template-columns: 28px minmax(0, 1fr); gap: 11px; }
   .passo-num { width: 26px; height: 26px; font-size: 13px; line-height: 26px; }
   .ajuda-final { padding: 18px; }
+  .botao-whatsapp { width: 100%; text-align: center; }
+  /* A mensagem verde quebra a linha no celular. Sem quebrar, 10 dos 16 artigos rolavam de lado a 390 px (a do Asaas ia
+     a 547 px), também no ar; achado em 04/12/2026, ao pôr o WhatsApp no fim da página. */
+  .deu-certo { white-space: normal; }
 }
 @media (max-width: 420px) {
   .marca-ajuda { display: none; }
