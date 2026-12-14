@@ -1,0 +1,351 @@
+<!doctype html>
+<html lang="pt-BR" data-raiz="../">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Criar um agente de IA | Ajuda do JuridFlow</title>
+<meta name="description" content="Um agente é um atendente virtual com as suas instruções. Veja como criar, treinar, testar e ligar um, e como pô-lo para atender dentro de um fluxo.">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<link rel="canonical" href="https://ajuda.juridflow.com.br/ferramentas/agente-de-ia.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Central de Ajuda do JuridFlow">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:title" content="Criar um agente de IA">
+<meta property="og:description" content="Um agente é um atendente virtual com as suas instruções. Veja como criar, treinar, testar e ligar um, e como pô-lo para atender dentro de um fluxo.">
+<meta property="og:url" content="https://ajuda.juridflow.com.br/ferramentas/agente-de-ia.html">
+<meta property="og:image" content="https://ajuda.juridflow.com.br/imagens/ferramentas/agente-de-ia/01-aba-agentes.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#6d28d9">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"TechArticle","headline":"Criar um agente de IA","description":"Um agente é um atendente virtual com as suas instruções. Veja como criar, treinar, testar e ligar um, e como pô-lo para atender dentro de um fluxo.","inLanguage":"pt-BR","dateModified":"2026-12-14","image":["https://ajuda.juridflow.com.br/imagens/ferramentas/agente-de-ia/01-aba-agentes.png"],"author":{"@type":"Organization","name":"Equipe JuridFlow","url":"https://juridflow.com.br"},"publisher":{"@type":"Organization","name":"JuridFlow","url":"https://juridflow.com.br"},"mainEntityOfPage":"https://ajuda.juridflow.com.br/ferramentas/agente-de-ia.html","isPartOf":{"@type":"WebSite","name":"Central de Ajuda do JuridFlow","url":"https://ajuda.juridflow.com.br/"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Todas as coleções","item":"https://ajuda.juridflow.com.br/"},{"@type":"ListItem","position":2,"name":"Ferramentas","item":"https://ajuda.juridflow.com.br/ferramentas/"},{"@type":"ListItem","position":3,"name":"Criar um agente de IA"}]}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Poppins:wght@600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../estilo.css">
+</head>
+<body>
+
+<div class="barra">
+  <div class="barra-dentro">
+    <a class="marca" href="../index.html" aria-label="Central de Ajuda do JuridFlow">
+      <svg viewBox="0 0 512 512" aria-hidden="true"><defs><linearGradient id="gm" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#7c3aed"/><stop offset="1" stop-color="#4f46e5"/></linearGradient></defs><rect width="512" height="512" rx="118" fill="url(#gm)"/><path d="M 291.8 133.1 L 291.8 307.2 A 71.7 71.7 0 0 1 148.5 307.2" fill="none" stroke="#fff" stroke-width="69.1" stroke-linecap="round" stroke-linejoin="round"/><circle cx="366.1" cy="327.7" r="36.9" fill="#c4b5fd"/></svg>
+      <span class="marca-nome">Jurid<b>Flow</b></span>
+      <span class="marca-ajuda">Central de Ajuda</span>
+    </a>
+    <a class="barra-link" href="https://juridflow.com.br">Ir para o JuridFlow</a>
+  </div>
+</div>
+
+<div class="busca-faixa compacta" id="topo">
+  <div class="busca-dentro">
+    
+    <form class="busca" role="search" onsubmit="return false">
+      <svg class="busca-icone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+      <label for="q" class="visualmente-oculto" style="position:absolute;left:-9999px">Buscar na ajuda</label>
+      <input id="q" type="search" placeholder="Buscar na ajuda" autocomplete="off" aria-controls="resultados" aria-autocomplete="list">
+      <ul class="resultados" id="resultados" role="listbox" hidden></ul>
+    </form>
+  </div>
+</div>
+
+<main class="pagina">
+  <div class="grade">
+    <aside class="indice" aria-label="Nesta página">
+      <p class="indice-titulo">Nesta página</p>
+      <ol data-indice></ol>
+    </aside>
+
+    <article class="artigo">
+      <header class="artigo-topo">
+        <nav class="trilha" aria-label="Trilha">
+          <a href="../index.html">Todas as coleções</a><span class="sep" aria-hidden="true">›</span>
+          <a href="index.html">Ferramentas</a><span class="sep ultimo" aria-hidden="true">›</span>
+          <span class="ultimo" aria-current="page">Criar um agente de IA</span>
+        </nav>
+        <h1>Criar um agente de IA</h1>
+        <p class="linha-fina">Um <strong>agente</strong> é um atendente virtual. Você escreve, em português, como ele deve se comportar: o tom, o que responder e o que não fazer. O JuridFlow então usa uma inteligência artificial (a do ChatGPT ou a do Claude) para responder seguindo o seu texto.</p>
+        <div class="autor">
+          <svg viewBox="0 0 512 512" aria-hidden="true"><defs><linearGradient id="ga" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#7c3aed"/><stop offset="1" stop-color="#4f46e5"/></linearGradient></defs><rect width="512" height="512" rx="118" fill="url(#ga)"/><path d="M 291.8 133.1 L 291.8 307.2 A 71.7 71.7 0 0 1 148.5 307.2" fill="none" stroke="#fff" stroke-width="69.1" stroke-linecap="round" stroke-linejoin="round"/><circle cx="366.1" cy="327.7" r="36.9" fill="#c4b5fd"/></svg>
+          <div><b>Equipe JuridFlow</b>Atualizado em 14 de dezembro de 2026</div>
+        </div>
+      </header>
+
+      <details class="indice-celular">
+        <summary>Nesta página</summary>
+        <ol data-indice></ol>
+      </details>
+
+<p style="margin-top:22px"><strong>O agente não responde sozinho ao cliente.</strong> Criar e ligar o agente não basta. Ele só fala quando um <strong>fluxo</strong> o chama, num passo de IA. Este artigo ensina a criar o agente e, no fim, a ligá-lo a um fluxo.</p>
+<p>O JuridFlow só executa o que você escrever. <strong>As instruções e a revisão das respostas são suas.</strong> A IA pode errar: teste antes de usar com clientes.</p>
+
+<h2 id="antes-de-comecar">Antes de começar</h2>
+<ul>
+<li><strong>Conecte a chave da IA.</strong> O agente usa a chave de IA do escritório, do fornecedor do modelo que você escolher (OpenAI, do ChatGPT, ou Anthropic, do Claude). Veja <a href="../conexoes/conectar-o-chatgpt-ou-o-claude.html">Conectar o ChatGPT ou o Claude</a>. Sem nenhuma chave conectada, a janela de criar mostra «Nenhuma IA configurada» e o botão <strong>Criar agente</strong> fica travado.</li>
+<li><strong>A aba depende do plano.</strong> Se o seu plano incluir, <strong>Agentes</strong> aparece dentro de <strong>Automações</strong>, no grupo <strong>Ferramentas</strong> do menu. Se não incluir, o item some do menu ou a aba não deixa criar. Se a aba estiver travada, aparece um cadeado e a frase «Agentes não está disponível no seu plano/cargo.» Para liberar, <a href="#ajuda-final">fale com a gente</a> pelo <code>contato@juridflow.com.br</code>.</li>
+<li><strong>Quem pode:</strong> quem tem a permissão de ver <strong>Agentes IA</strong> (é o nome da linha na tabela de cargos) vê a lista. <strong>Criar</strong> pede a permissão de criar. <strong>Editar, ligar, desligar, treinar e testar</strong> pedem a de editar. <strong>Excluir</strong> pede a de excluir. O dono sempre pode tudo. No padrão, o Gestor vê, cria e edita, mas não exclui. Atendente e SDR só veem os agentes que eles mesmos criaram e não criam; o Estagiário não vê a aba. Veja <a href="../primeiros-passos/cargos-e-permissoes.html">Cargos e permissões</a>.</li>
+<li><strong>Saiba o básico de fluxos.</strong> Veja <a href="primeiro-fluxo.html">Criar o primeiro fluxo</a>.</li>
+</ul>
+
+<h2 id="passo-a-passo-criar-um-agente">Passo a passo: criar um agente</h2>
+<ol class="passos">
+<li class="passo" id="passo-1">
+<span class="passo-num" aria-hidden="true">1</span>
+<div class="passo-corpo">
+<div class="passo-texto">
+<p><strong>Clique em Automações</strong>, no grupo <strong>Ferramentas</strong> do menu.</p>
+</div>
+</div>
+</li>
+<li class="passo" id="passo-2">
+<span class="passo-num" aria-hidden="true">2</span>
+<div class="passo-corpo">
+<div class="passo-texto">
+<p><strong>Abra a aba Agentes.</strong></p>
+</div>
+</div>
+</li>
+<li class="passo com-foto" id="passo-3">
+<span class="passo-num" aria-hidden="true">3</span>
+<div class="passo-corpo">
+<div class="passo-texto">
+<p><strong>Clique em Novo</strong>, o botão redondo da faixa roxa. Também serve <strong>Criar primeiro agente</strong>, no meio da lista vazia da aba <strong>Meus</strong>.</p>
+</div>
+<figure>
+<button class="foto" type="button" aria-label="Ampliar a imagem do passo 3">
+<img src="../imagens/ferramentas/agente-de-ia/01-aba-agentes.webp" width="1536" height="900" alt="A aba Agentes: o item Automações no menu (1), a aba Agentes (2) e o botão Novo (3)" decoding="async">
+</button>
+<figcaption>Os números vermelhos são os passos. Clique na imagem para ampliar.</figcaption>
+</figure>
+<div class="passo-depois">
+<p>A janela <strong>Criar novo agente</strong> abre. No alto há <strong>Começar de um template</strong>, com quatro atalhos (<strong>Trabalhista</strong>, <strong>Atendimento</strong>, <strong>Analista</strong> e <strong>Geral</strong>) que já preenchem nome, área e texto. Você pode usar um deles e ajustar, ou preencher tudo do zero, como abaixo.</p>
+</div>
+</div>
+</li>
+<li class="passo" id="passo-4">
+<span class="passo-num" aria-hidden="true">4</span>
+<div class="passo-corpo">
+<div class="passo-texto">
+<p><strong>Escreva o Nome.</strong> É obrigatório. Exemplo: «Atendente da recepção».</p>
+</div>
+</div>
+</li>
+<li class="passo" id="passo-5">
+<span class="passo-num" aria-hidden="true">5</span>
+<div class="passo-corpo">
+<div class="passo-texto">
+<p><strong>Escolha a Área.</strong> É uma lista, de «Direito Trabalhista» a «Geral / Recepção» e «FAQ do Escritório». Ela organiza a lista de agentes e o filtro «Todas as áreas».</p>
+</div>
+</div>
+</li>
+<li class="passo com-foto" id="passo-6">
+<span class="passo-num" aria-hidden="true">6</span>
+<div class="passo-corpo">
+<div class="passo-texto">
+<p><strong>Escreva a Descrição curta</strong>, se quiser: o papel do agente em uma linha.</p>
+</div>
+<figure>
+<button class="foto foto-janela" type="button" aria-label="Ampliar a imagem do passo 6">
+<img src="../imagens/ferramentas/agente-de-ia/02-identidade.webp" width="726" height="363" alt="Nome (4), Área (5) e Descrição curta (6)" loading="lazy" decoding="async">
+</button>
+</figure>
+</div>
+</li>
+<li class="passo" id="passo-7">
+<span class="passo-num" aria-hidden="true">7</span>
+<div class="passo-corpo">
+<div class="passo-texto">
+<p><strong>Escolha o modelo</strong> em <strong>Modelo (cérebro do agente)</strong>. A janela mostra só os modelos da IA que você conectou:</p>
+<ul class="artigo-lista">
+<li>ChatGPT: GPT-4o Mini, GPT-4o, GPT-4.1, GPT-5, GPT-5.1, GPT-5.2 e GPT-5.5.</li>
+<li>Claude: Claude Haiku 4.5, Claude Sonnet 4.6 e Claude Opus 4.7.</li>
+</ul>
+<p>Se só o Claude estiver conectado, o modelo já vem marcado em Claude Haiku 4.5. Cada cartão traz uma frase curta sobre o modelo. Para começar, o que vier marcado serve.</p>
+</div>
+</div>
+</li>
+<li class="passo" id="passo-8">
+<span class="passo-num" aria-hidden="true">8</span>
+<div class="passo-corpo">
+<div class="passo-texto">
+<p><strong>Escreva as instruções</strong>, no campo <strong>Prompt de sistema</strong>. É o mais importante: diga quem o agente é, como fala e o que ele não deve fazer. Mínimo de 10 caracteres, máximo de 32.000. Dicas para escrever:</p>
+<ul class="artigo-lista">
+<li>Diga que ele é o <strong>assistente virtual</strong> do escritório, nunca advogado nem pessoa.</li>
+<li>Mande <strong>não prometer resultado</strong> nem opinar sobre o caso.</li>
+<li>Diga quando passar a conversa para a equipe.</li>
+</ul>
+</div>
+</div>
+</li>
+<li class="passo" id="passo-9">
+<span class="passo-num" aria-hidden="true">9</span>
+<div class="passo-corpo">
+<div class="passo-texto">
+<p><strong>Ajuste o Tom da resposta</strong>, se quiser: de <strong>Preciso</strong> a <strong>Criativo</strong>. Para respostas padronizadas, fique perto de «Preciso». Nos modelos GPT-5, a janela avisa que o controle não se aplica: «GPT-5 responde no tom padrão — este controle não se aplica.»</p>
+</div>
+</div>
+</li>
+<li class="passo" id="passo-10">
+<span class="passo-num" aria-hidden="true">10</span>
+<div class="passo-corpo">
+<div class="passo-texto">
+<p><strong>Ajuste o Tamanho da resposta</strong>, se quiser: um número entre 100 e 4000. A janela mostra, embaixo, quantas palavras isso dá, mais ou menos.</p>
+</div>
+</div>
+</li>
+<li class="passo com-foto" id="passo-11">
+<span class="passo-num" aria-hidden="true">11</span>
+<div class="passo-corpo">
+<div class="passo-texto">
+<p><strong>Clique em Criar agente.</strong> Aparece «Agente criado!». Se faltar o nome, a janela avisa «Nome é obrigatório»; se o texto for curto demais, «Prompt muito curto».</p>
+</div>
+<figure>
+<button class="foto foto-janela" type="button" aria-label="Ampliar a imagem do passo 11">
+<img src="../imagens/ferramentas/agente-de-ia/03-instrucoes.webp" width="702" height="666" alt="O Prompt de sistema (8), o Tom (9), o Tamanho (10) e o botão Criar agente (11)" loading="lazy" decoding="async">
+</button>
+</figure>
+</div>
+</li>
+<li class="passo" id="passo-12">
+<span class="passo-num" aria-hidden="true">12</span>
+<div class="passo-corpo">
+<div class="passo-texto">
+<p><strong>Ligue o agente.</strong> Procure-o na lista (aba <strong>Escritório</strong> ou <strong>Meus</strong>). <strong>O agente novo nasce desligado</strong>, mesmo com <strong>Ativar imediatamente</strong> marcado. Use a chave ao lado do nome (ela se chama «Ligar ou desligar o agente»). Aparece «Atualizado». Só agente ligado aparece na escolha do fluxo.</p>
+</div>
+</div>
+</li>
+</ol>
+
+<h2 id="dar-conhecimento-ao-agente-e-testar">Dar conhecimento ao agente e testar</h2>
+<p><strong>13. Abra o menu ⋯ do agente e clique em Treinar.</strong> A janela <strong>Treinamento</strong> tem quatro abas:</p>
+<ul>
+<li><strong>Docs:</strong> envie um arquivo (PDF, DOCX, TXT, MD, CSV ou JSON). Cada arquivo mostra <strong>texto OK</strong> ou <strong>sem texto</strong>. Em «sem texto» a IA não vê o conteúdo; use o botão de reprocessar ou envie em outro formato. O Word antigo (.doc) costuma ficar «sem texto»: salve como DOCX ou PDF.</li>
+<li><strong>Link:</strong> guarda o nome e o endereço. <strong>O agente não abre a página</strong>: ele só recebe o nome e o endereço escritos. Para ele conhecer o conteúdo, cole o texto.</li>
+<li><strong>Texto:</strong> cole um texto, com título e conteúdo, até 50.000 caracteres.</li>
+<li><strong>Testar:</strong> veja o passo 14.</li>
+</ul>
+<p>Um documento muito longo entra só em parte. Prefira textos curtos e objetivos.</p>
+<p><strong>14. Na aba Testar, escreva uma pergunta</strong> em <strong>Pergunta de teste</strong>, como se fosse o cliente.</p>
+<p><strong>15. Clique em Enviar pergunta ao agente.</strong> A resposta aparece em <strong>Resposta do agente</strong>. O teste funciona mesmo com o agente desligado e usa a chave do escritório.</p>
+<p>Leia a resposta. Se não ficou como você quer, mude as instruções (menu ⋯, <strong>Editar</strong>) e teste de novo.</p>
+<figure>
+<button class="foto foto-janela" type="button" aria-label="Ampliar a imagem">
+<img src="../imagens/ferramentas/agente-de-ia/04-testar.webp" width="692" height="555" alt="A aba Testar: a pergunta (14), o botão Enviar pergunta ao agente (15) e a resposta" loading="lazy" decoding="async">
+</button>
+</figure>
+<p>Com o agente ligado, aparece também o botão <strong>Conversar</strong> na lista: uma conversa de teste dentro do JuridFlow, só para a equipe. Ela <strong>não</strong> envia nada ao cliente.</p>
+
+<h2 id="capturar-dados-da-conversa-opcional">Capturar dados da conversa (opcional)</h2>
+<p>Na janela de criar, a parte <strong>Variáveis a capturar da conversa</strong> (ela só mostra os campos se o escritório já tiver campos do cliente) diz à IA quais informações tirar da conversa e em que campo da ficha do cliente guardar. Clique em <strong>Adicionar variável</strong>, escolha o <strong>Campo de destino</strong>, dê um <strong>Atributo (nome técnico)</strong> (letras, números e sublinhado) e, se quiser, uma <strong>Descrição para a IA</strong>. Os campos nascem em <a href="../configuracoes/campos-de-cliente.html">Campos de cliente</a>.</p>
+<p>A captura só acontece <strong>dentro de um fluxo</strong>, quando o agente é usado num passo de IA. Se você escrever uma palavra entre colchetes no texto, como [valor_financiado], ao salvar o sistema abre a janela «Criar os campos que o seu prompt usa», para criar o campo.</p>
+
+<h2 id="por-o-agente-para-atender">Pôr o agente para atender</h2>
+<p>Para o agente falar com o cliente, ponha-o num fluxo. O fluxo precisa de um gatilho, como <strong>Mensagem recebida</strong>: veja <a href="primeiro-fluxo.html">Criar o primeiro fluxo</a>, que explica o editor.</p>
+<p>No editor, clique em <strong>Adicionar passo</strong> e abra o grupo <strong>Inteligência artificial</strong>. Há três passos que usam um agente:</p>
+<ul>
+<li><strong>Atendente IA:</strong> conduz a conversa inteira, com a ajuda do roteiro que você escrever no passo. Escolha o agente em <strong>Agente (cérebro)</strong>.</li>
+<li><strong>Responder com IA:</strong> gera uma resposta só e devolve o controle ao fluxo. Escolha o agente em <strong>Agente de IA</strong>. Se deixar «— Prompt livre (sem agente) —», o passo usa um texto avulso e não o agente.</li>
+<li><strong>Consultar IA (uso interno):</strong> faz uma pergunta à IA e salva a resposta num campo. Não envia nada ao cliente.</li>
+</ul>
+<p>A lista de agentes do passo mostra <strong>só os agentes ligados</strong>. Ao lado do nome aparece o modelo e, se faltar chave, a marca «sem API key». Conecte a chave e a marca some.</p>
+<p>Depois, salve e ligue o fluxo. A conversa passa a ser respondida pelo agente quando o gatilho acontece. Se o passo disser que os agentes ficam em «Integrações → Agentes de IA», lembre: eles ficam em <strong>Automações › Agentes</strong>.</p>
+
+<h2 id="cuidados">Cuidados</h2>
+<div class="nota nota-vermelha">
+<ul>
+<li><strong>Teste antes de ligar o fluxo.</strong> Quem escreve o fluxo e as instruções responde pelo que o agente diz.</li>
+<li><strong>Nada de prometer resultado.</strong> Peça nas instruções que o agente não prometa resultado nem dê opinião sobre o caso.</li>
+<li><strong>Desligar o agente</strong> faz o passo do fluxo falhar. Se um fluxo usa o agente, deixe-o ligado.</li>
+<li><strong>Excluir apaga o agente e os documentos dele</strong>, e não dá para desfazer.</li>
+</ul>
+</div>
+
+<h2 id="como-saber-se-deu-certo">Como saber se deu certo</h2>
+<p><strong>1.</strong> Aparece «Agente criado!» e o agente entra na lista.</p>
+<p><strong>2.</strong> A chave dele está ligada e a faixa roxa mostra «agentes ligados» com o número certo.</p>
+<p><strong>3.</strong> Na aba <strong>Testar</strong>, a resposta segue as suas instruções.</p>
+<p><strong>4.</strong> No fluxo, o agente aparece na lista do passo de IA, sem «sem API key».</p>
+
+<details class="secao-recolhida">
+<summary><h2 id="deu-algo-errado">Deu algo errado?</h2></summary>
+<div class="secao-corpo">
+<table class="tabela">
+<thead><tr><th scope="col">O que aparece</th><th scope="col">O que fazer</th></tr></thead>
+<tbody>
+<tr><td>«Nenhuma IA configurada» e o botão <strong>Criar agente</strong> travado</td><td>Conecte a chave do ChatGPT ou do Claude. Veja <a href="../conexoes/conectar-o-chatgpt-ou-o-claude.html">Conectar o ChatGPT ou o Claude</a>.</td></tr>
+<tr><td>«Agentes não está disponível no seu plano/cargo.»</td><td>Fale com o dono ou com a gente pelo <code>contato@juridflow.com.br</code>.</td></tr>
+<tr><td>«Erro ao criar» com «Sem permissão para criar agentes.»</td><td>O seu cargo não cria agentes. Fale com o dono.</td></tr>
+<tr><td>«Erro ao criar» com a frase de que o módulo «não faz parte do seu plano»</td><td>O plano não inclui Agentes. <a href="#ajuda-final">Fale com a gente</a>.</td></tr>
+<tr><td>«Erro ao criar» com um aviso de limite atingido</td><td>O limite de agentes do plano acabou. Apague um agente que não usa ou <a href="#ajuda-final">fale com a gente</a>.</td></tr>
+<tr><td>«Erro ao clonar» (aba <strong>Templates</strong>)</td><td>O botão <strong>Clonar</strong> copia um agente pronto do JuridFlow. Se disser «Sem permissão para criar agentes.», crie o agente do zero ou peça ao dono.</td></tr>
+<tr><td>Criei o agente e a aba <strong>Meus</strong> está vazia</td><td>Olhe a aba <strong>Escritório</strong>.</td></tr>
+<tr><td>O agente não aparece na lista do passo do fluxo</td><td>Ele está desligado. Ligue a chave.</td></tr>
+<tr><td>O passo do fluxo falha com «não encontrado, inativo ou sem API key configurada»</td><td>Ligue o agente e conecte a chave de IA.</td></tr>
+<tr><td>O agente não sabe o que está no meu documento</td><td>Confira se o arquivo mostra <strong>texto OK</strong>. Com <strong>sem texto</strong>, reprocesse ou troque o formato.</td></tr>
+<tr><td>«Erro ao testar»</td><td>Leia o motivo na mensagem. O mais comum é a chave do fornecedor do modelo não estar conectada.</td></tr>
+</tbody>
+</table>
+</div>
+</details>
+<h2 id="perguntas">Perguntas</h2>
+<details class="pergunta" id="o-agente-responde-ao-cliente-assim-que-eu-o-ligo">
+<summary><h3>O agente responde ao cliente assim que eu o ligo?</h3></summary>
+<div class="resposta">
+<p>Não. Ele só responde quando um fluxo o chama, num passo de IA, e o fluxo está ligado.</p>
+</div>
+</details>
+<details class="pergunta" id="o-que-e-onde-usar-modulos">
+<summary><h3>O que é «Onde usar (módulos)»?</h3></summary>
+<div class="resposta">
+<p>Uma marcação que fica gravada e aparece na lista. O sistema não a usa para decidir onde o agente atua: quem decide é o fluxo.</p>
+</div>
+</details>
+<details class="pergunta" id="preciso-de-uma-chave-para-cada-agente">
+<summary><h3>Preciso de uma chave para cada agente?</h3></summary>
+<div class="resposta">
+<p>Não. Os agentes usam a chave do escritório, do fornecedor do modelo escolhido.</p>
+</div>
+</details>
+<details class="pergunta" id="qual-modelo-escolher">
+<summary><h3>Qual modelo escolher?</h3></summary>
+<div class="resposta">
+<p>O que vier marcado serve para começar. Teste e compare as respostas na aba <strong>Testar</strong>.</p>
+</div>
+</details>
+<details class="pergunta" id="o-que-e-o-icone-de-chave-ao-lado-do-nome-do-agente">
+<summary><h3>O que é o ícone de chave ao lado do nome do agente?</h3></summary>
+<div class="resposta">
+<p>A tela o chama de «Chave própria». Ele indica que há uma chave de IA que o agente consegue usar.</p>
+</div>
+</details>
+<details class="pergunta" id="os-numeros-da-faixa-roxa-mostram-o-uso-com-clientes">
+<summary><h3>Os números da faixa roxa mostram o uso com clientes?</h3></summary>
+<div class="resposta">
+<p>Não. Conversas, tokens e custo da faixa contam as conversas de teste feitas na tela <strong>Conversar</strong>.</p>
+</div>
+</details>
+
+
+      <nav class="vizinhos" aria-label="Outros artigos">
+        <a class="vizinho anterior" href="distribuir-conversas.html"><span>← Anterior</span><b>Distribuir conversas entre a equipe</b></a>
+        
+      </nav>
+    </article>
+  </div>
+
+  <section class="ajuda-final" id="ajuda-final" aria-label="Ainda com dúvida">
+    <p><b>Ainda com dúvida?</b><br>Fale com a gente pelo e-mail <a href="mailto:contato@juridflow.com.br">contato@juridflow.com.br</a>.</p>
+  </section>
+</main>
+
+<footer class="rodape">JuridFlow, um produto Devular.</footer>
+
+<dialog class="zoom" id="zoom" aria-label="Imagem ampliada">
+  <button class="zoom-fechar" type="button" data-fechar>Fechar ✕</button>
+  <img alt="">
+</dialog>
+
+<script src="../busca.js"></script>
+<script src="../ajuda.js"></script>
+</body>
+</html>
