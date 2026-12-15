@@ -249,6 +249,29 @@
 </ul>
 <p>A lista de agentes do passo mostra <strong>só os agentes ligados</strong>. Ao lado do nome aparece o modelo e, se faltar chave, a marca «sem API key». Conecte a chave e a marca some.</p>
 <p>Depois, salve e ligue o fluxo. A conversa passa a ser respondida pelo agente quando o gatilho acontece. Se o passo disser que os agentes ficam em «Integrações → Agentes de IA», lembre: eles ficam em <strong>Automações › Agentes</strong>.</p>
+<h3 id="contar-ao-cliente-o-andamento-dos-processos">Contar ao cliente o andamento dos processos</h3>
+<p>O <strong>Atendente IA</strong> pode contar ao cliente, pela conversa, como estão os processos dele. Antes, o sistema confere o nome completo e o CPF do titular.</p>
+<p><strong>16. No passo Atendente IA, marque Andamento dos processos (confere nome e CPF)</strong>, em <strong>Consultas</strong>. Abre um quadro azul com as regras dos passos 17 a 21.</p>
+<p><strong>17. Em Atraso que bloqueia o andamento, escreva o valor e os dias.</strong> Se as cobranças vencidas do cliente somarem mais que o valor, ou se a mais antiga estiver vencida há mais dias que o limite, o agente não conta o andamento e passa a conversa para o financeiro. Campo vazio vale o número que aparece apagado nele: R$ 500 e 60 dias.</p>
+<p><strong>18. Marque as Categorias de honorários iniciais.</strong> Cobrança vencida de uma dessas categorias também bloqueia o andamento, qualquer que seja o valor. A lista é a das <a href="../configuracoes/categorias-do-financeiro.html">Categorias de cobrança e de despesa</a>.</p>
+<p><strong>19. Deixe marcado 1ª parcela em atraso conta como honorário inicial</strong>, se a primeira parcela vencida também deve bloquear. Ela já vem marcada.</p>
+<p><strong>20. Em Ação para o financeiro, escolha a ação que leva a conversa ao financeiro.</strong> Ela precisa estar ligada no passo. Uma forma: em <strong>+ Ação customizada</strong>, crie a ação «financeiro» e ligue a saída dela num passo <strong>Distribuir atendimento</strong> do setor Financeiro (veja <a href="distribuir-conversas.html">Distribuir conversas entre a equipe</a>). Ação que não está ligada aparece com «(não ligada)», e o agente usa a da equipe no lugar dela.</p>
+<p><strong>21. Em Ação para a equipe, escolha a ação que leva a conversa à equipe</strong>, como <strong>Transferir p/ humano</strong>.</p>
+<figure>
+<button class="foto foto-janela" type="button" aria-label="Ampliar a imagem">
+<img src="../imagens/ferramentas/agente-de-ia/05-andamento.webp" width="381" height="632" alt="O quadro da consulta: a caixa Andamento dos processos (16), o atraso que bloqueia (17), as categorias de honorários iniciais (18), a 1ª parcela (19) e as ações do financeiro (20) e da equipe (21)" loading="lazy" decoding="async">
+</button>
+</figure>
+<p>Na conversa, acontece assim:</p>
+<ul>
+<li>O agente pede o nome completo do titular e o CPF. O sistema compara os dois com o cadastro do número que está escrevendo. A IA não vê o CPF do cadastro.</li>
+<li>Se não conferir, o agente pede para mandar de novo, sem dizer qual dos dois está errado. Na 3ª tentativa errada em 24 horas, a conversa vai para a equipe.</li>
+<li>Número sem cadastro de cliente com CPF: a conversa vai para a equipe, e o agente não diz se o CPF existe.</li>
+<li>Conferiu: o agente conta, com as palavras dele, como está cada processo do cadastro (até 10; dos outros, diz que o advogado responsável vai informar). Processo marcado com <strong>Esconder do app</strong> fica de fora.</li>
+<li>Pergunta de prazo, valor ou chance: o agente diz que o advogado responsável vai explicar e passa a conversa para a equipe.</li>
+<li>Atraso abaixo dos limites: o agente conta o andamento e, no fim, avisa com delicadeza que há um valor em aberto e passa para o financeiro. Ele não diz valor nem data.</li>
+<li>O agente só sabe o que já está no JuridFlow.</li>
+</ul>
 
 <h2 id="cuidados">Cuidados</h2>
 <div class="nota nota-vermelha">
