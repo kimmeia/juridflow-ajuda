@@ -17,7 +17,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#6d28d9">
 <link rel="icon" href="../favicon.svg" type="image/svg+xml">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"TechArticle","headline":"Criar um agente de IA","description":"Um agente é um atendente virtual com as suas instruções. Veja como criar, treinar, testar e ligar um, e como pô-lo para atender dentro de um fluxo.","inLanguage":"pt-BR","dateModified":"2026-12-14","image":["https://ajuda.juridflow.com.br/imagens/ferramentas/agente-de-ia/01-aba-agentes.png"],"author":{"@type":"Organization","name":"Equipe JuridFlow","url":"https://juridflow.com.br"},"publisher":{"@type":"Organization","name":"JuridFlow","url":"https://juridflow.com.br"},"mainEntityOfPage":"https://ajuda.juridflow.com.br/ferramentas/agente-de-ia.html","isPartOf":{"@type":"WebSite","name":"Central de Ajuda do JuridFlow","url":"https://ajuda.juridflow.com.br/"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"TechArticle","headline":"Criar um agente de IA","description":"Um agente é um atendente virtual com as suas instruções. Veja como criar, treinar, testar e ligar um, e como pô-lo para atender dentro de um fluxo.","inLanguage":"pt-BR","dateModified":"2026-12-17","image":["https://ajuda.juridflow.com.br/imagens/ferramentas/agente-de-ia/01-aba-agentes.png"],"author":{"@type":"Organization","name":"Equipe JuridFlow","url":"https://juridflow.com.br"},"publisher":{"@type":"Organization","name":"JuridFlow","url":"https://juridflow.com.br"},"mainEntityOfPage":"https://ajuda.juridflow.com.br/ferramentas/agente-de-ia.html","isPartOf":{"@type":"WebSite","name":"Central de Ajuda do JuridFlow","url":"https://ajuda.juridflow.com.br/"}}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Todas as coleções","item":"https://ajuda.juridflow.com.br/"},{"@type":"ListItem","position":2,"name":"Ferramentas","item":"https://ajuda.juridflow.com.br/ferramentas/"},{"@type":"ListItem","position":3,"name":"Criar um agente de IA"}]}</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -67,7 +67,7 @@
         <p class="linha-fina">Um <strong>agente</strong> é um atendente virtual. Você escreve, em português, como ele deve se comportar: o tom, o que responder e o que não fazer. O JuridFlow então usa uma inteligência artificial (a do ChatGPT ou a do Claude) para responder seguindo o seu texto.</p>
         <div class="autor">
           <svg viewBox="0 0 512 512" aria-hidden="true"><defs><linearGradient id="ga" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#7c3aed"/><stop offset="1" stop-color="#4f46e5"/></linearGradient></defs><rect width="512" height="512" rx="118" fill="url(#ga)"/><path d="M 291.8 133.1 L 291.8 307.2 A 71.7 71.7 0 0 1 148.5 307.2" fill="none" stroke="#fff" stroke-width="69.1" stroke-linecap="round" stroke-linejoin="round"/><circle cx="366.1" cy="327.7" r="36.9" fill="#c4b5fd"/></svg>
-          <div><b>Equipe JuridFlow</b>Atualizado em 14 de dezembro de 2026</div>
+          <div><b>Equipe JuridFlow</b>Atualizado em 17 de dezembro de 2026</div>
         </div>
       </header>
 
@@ -251,23 +251,29 @@
 <p>Depois, salve e ligue o fluxo. A conversa passa a ser respondida pelo agente quando o gatilho acontece. Se o passo disser que os agentes ficam em «Integrações → Agentes de IA», lembre: eles ficam em <strong>Automações › Agentes</strong>.</p>
 <h3 id="contar-ao-cliente-o-andamento-dos-processos">Contar ao cliente o andamento dos processos</h3>
 <p>O <strong>Atendente IA</strong> pode contar ao cliente, pela conversa, como estão os processos dele. Antes, o sistema confere o nome completo e o CPF do titular.</p>
-<p><strong>16. No passo Atendente IA, marque Andamento dos processos (confere nome e CPF)</strong>, em <strong>Consultas</strong>. Abre um quadro azul com as regras dos passos 17 a 21.</p>
+<p><strong>16. No passo Atendente IA, marque Andamento dos processos (confere nome e CPF)</strong>, em <strong>Consultas</strong>. Abre um quadro azul com as regras dos passos 17 a 22.</p>
 <p><strong>17. Em Atraso que bloqueia o andamento, escreva o valor e os dias.</strong> Se as cobranças vencidas do cliente somarem mais que o valor, ou se a mais antiga estiver vencida há mais dias que o limite, o agente não conta o andamento e passa a conversa para o financeiro. Campo vazio vale o número que aparece apagado nele: R$ 500 e 60 dias.</p>
 <p><strong>18. Marque as Categorias de honorários iniciais.</strong> Cobrança vencida de uma dessas categorias também bloqueia o andamento, qualquer que seja o valor. A lista é a das <a href="../configuracoes/categorias-do-financeiro.html">Categorias de cobrança e de despesa</a>.</p>
 <p><strong>19. Deixe marcado 1ª parcela em atraso conta como honorário inicial</strong>, se a primeira parcela vencida também deve bloquear. Ela já vem marcada.</p>
 <p><strong>20. Em Ação para o financeiro, escolha a ação que leva a conversa ao financeiro.</strong> Ela precisa estar ligada no passo. Uma forma: em <strong>+ Ação customizada</strong>, crie a ação «financeiro» e ligue a saída dela num passo <strong>Distribuir atendimento</strong> do setor Financeiro (veja <a href="distribuir-conversas.html">Distribuir conversas entre a equipe</a>). Ação que não está ligada aparece com «(não ligada)», e o agente usa a da equipe no lugar dela.</p>
 <p><strong>21. Em Ação para a equipe, escolha a ação que leva a conversa à equipe</strong>, como <strong>Transferir p/ humano</strong>.</p>
+<p><strong>22. Deixe marcada Pausa antes de contar o andamento (recomendado)</strong>, se o agente deve esperar um pouco antes de contar, como uma pessoa que vai olhar os processos. Ela já vem marcada. Em <strong>Mensagem de espera</strong>, escreva o que o cliente recebe na hora; vazio vale «Aguarde um momento enquanto verifico seus processos.». Em <strong>O andamento sai entre … e … minutos depois</strong>, escreva o tempo, de 1 a 15 minutos; vazio vale 2 e 5. O tempo é sorteado a cada conversa.</p>
 <figure>
 <button class="foto foto-janela" type="button" aria-label="Ampliar a imagem">
-<img src="../imagens/ferramentas/agente-de-ia/05-andamento.webp" width="381" height="632" alt="O quadro da consulta: a caixa Andamento dos processos (16), o atraso que bloqueia (17), as categorias de honorários iniciais (18), a 1ª parcela (19) e as ações do financeiro (20) e da equipe (21)" loading="lazy" decoding="async">
+<img src="../imagens/ferramentas/agente-de-ia/05-andamento.webp" width="381" height="870" alt="O quadro da consulta: a caixa Andamento dos processos (16), o atraso que bloqueia (17), as categorias de honorários iniciais (18), a 1ª parcela (19), as ações do financeiro (20) e da equipe (21) e a pausa (22)" loading="lazy" decoding="async">
 </button>
 </figure>
 <p>Na conversa, acontece assim:</p>
 <ul>
-<li>O agente pede o nome completo do titular e o CPF. O sistema compara os dois com o cadastro do número que está escrevendo. A IA não vê o CPF do cadastro.</li>
-<li>Se não conferir, o agente pede para mandar de novo, sem dizer qual dos dois está errado. Na 3ª tentativa errada em 24 horas, a conversa vai para a equipe.</li>
-<li>Número sem cadastro de cliente com CPF: a conversa vai para a equipe, e o agente não diz se o CPF existe.</li>
-<li>Conferiu: o agente conta, com as palavras dele, como está cada processo do cadastro (até 10; dos outros, diz que o advogado responsável vai informar). Processo marcado com <strong>Esconder do app</strong> fica de fora.</li>
+<li>Antes de pedir qualquer dado, o agente confirma o que a pessoa quer. Se ela mandou só um nome, sem dizer o assunto, ele pergunta se ela deseja ver o andamento de um processo.</li>
+<li>Quem já é cliente (fora da etapa de lead e com CPF no cadastro do número que está escrevendo) é chamado pelo primeiro nome e manda só o CPF. Os outros mandam o nome completo do titular e o CPF; se mandarem só um dos dois, o agente pede só o que falta. A IA não vê o CPF do cadastro.</li>
+<li>Se não conferir, o agente pede para mandar de novo, sem dizer o que está errado. Na 3ª tentativa errada em 24 horas, a conversa vai para a equipe.</li>
+<li>Lead ou número sem cadastro de cliente com CPF: a conversa vai para a equipe, e o agente não diz se o CPF existe.</li>
+<li>Conferiu: o agente conta, com as palavras dele, em que fase está cada processo do cadastro e só a última movimentação, com a frase do app do cliente (até 10 processos; dos outros, diz que o advogado responsável vai informar). Ele não faz lista de movimentações, mesmo se pedirem detalhes. Processo marcado com <strong>Esconder do app</strong> fica de fora.</li>
+<li>Se perguntarem da sentença, o agente conta o resultado e o recurso que o escritório já entregou. Se a sentença foi contra o cliente e não há recurso entregue, ele não fala de recurso: diz que o advogado responsável vai explicar e passa a conversa para a equipe.</li>
+<li>Pedido para falar com alguém da equipe sem dizer o assunto: no 1º e no 2º pedido, o agente pergunta do que se trata; no 3º, passa a conversa.</li>
+<li>Frase que compromete o escritório (prazo perdido, erro, esquecimento, atraso) não sai. Se a IA insistir nela, o cliente recebe «Vou confirmar esse ponto com a equipe e te retorno por aqui.», e a conversa vai para a equipe.</li>
+<li>Com a pausa ligada, o cliente recebe na hora só a mensagem de espera, e o andamento chega sozinho no tempo sorteado. O que ele escrever nesse meio-tempo fica guardado: depois do andamento, o agente responde, a não ser que seja só um «ok» ou um «obrigado». Se alguém da equipe escrever ao cliente durante a pausa, ou se a conversa for resolvida ou fechada, o andamento não sai. Só passar a conversa para outra pessoa não cancela.</li>
 <li>Pergunta de prazo, valor ou chance: o agente diz que o advogado responsável vai explicar e passa a conversa para a equipe.</li>
 <li>Atraso abaixo dos limites: o agente conta o andamento e, no fim, avisa com delicadeza que há um valor em aberto e passa para o financeiro. Ele não diz valor nem data.</li>
 <li>O agente só sabe o que já está no JuridFlow.</li>
